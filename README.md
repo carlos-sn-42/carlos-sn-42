@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  <!-- <img src="https://capsule-render.vercel.app/api?type=venom&height=300&color=timeGradient&section=header&reversal=false&text=Carlos+Eduardo&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" /> -->
 
-<!--
-**carlos-sn-42/carlos-sn-42** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=false&text=Carlos+Eduardo&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60" />
+</div>
 
-Here are some ideas to get you started:
+## Olá, Mundo! <img width="3%" src="cat-and-mouse.gif">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+<div align="center">
+  
+  <p>
+    <img src="fire.gif" style="width: 10%; display: inline-block;" data-target="animated-image.originalImage">
+    <span>
+      No meu repositório, você encontrará meus projetos e experimentos, espero que gostem.
+    </span>
+    <img src="fire.gif" style="width: 10%; display: inline-block;" data-target="animated-image.originalImage">
+  </p>
+</div>
+
+<img src="cat-and-mouse.gif" style="width: 100%; display: inline-block;" data-target="animated-image.originalImage">
+
+<div width="50%" align="center">
+  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=carlos-sn-42&theme=radical&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>
+</div>
+<!-- TEMAS: dark, radical, merko, gruvbox, tokyonight, onedark, cobalt, synthwave, highcontrast, dracula -->
